@@ -2,10 +2,6 @@ package pt.ipt.technochained.model;
 
 import java.util.*;
 
-/**
- * Serializador e parser JSON (RFC 8259) em Java puro sem dependências externas.
- * Permite gerar um executável .jar único em projetos Java with Ant.
- */
 public final class JsonUtils {
 
     private JsonUtils() {}

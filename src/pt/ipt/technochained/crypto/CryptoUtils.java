@@ -11,7 +11,7 @@ import javax.crypto.spec.*;
 
 public final class CryptoUtils {
 
-    // Configuração Central (troque para RSA / 2048 / SHA256withRSA se preferir)
+    // Configuração Central
     public static final String KEY_ALGORITHM = "EC";
     public static final int KEY_SIZE = 256;
     public static final String SIGNATURE_ALGORITHM = "SHA256withECDSA";
