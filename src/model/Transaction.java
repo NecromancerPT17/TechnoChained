@@ -1,6 +1,6 @@
-package pt.ipt.technochained.model;
+package model;
 
-import pt.ipt.technochained.crypto.CryptoUtils;
+import crypto.CryptoUtils;
 
 import java.io.Serial;
 import java.io.Serializable;

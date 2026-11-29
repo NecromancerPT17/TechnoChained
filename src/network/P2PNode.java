@@ -1,11 +1,11 @@
-package pt.ipt.technochained.network;
+package network;
 
-import pt.ipt.technochained.blockchain.Block;
-import pt.ipt.technochained.blockchain.Blockchain;
-import pt.ipt.technochained.blockchain.CredentialRecord;
-import pt.ipt.technochained.miner.MiningResult;
-import pt.ipt.technochained.miner.ParallelMiner;
-import pt.ipt.technochained.model.Transaction;
+import blockchain.Block;
+import blockchain.Blockchain;
+import blockchain.CredentialRecord;
+import miner.MiningResult;
+import miner.ParallelMiner;
+import model.Transaction;
 
 import java.io.Serial;
 import java.rmi.RemoteException;
@@ -223,7 +223,6 @@ public class P2PNode extends UnicastRemoteObject implements RemoteNode {
         miner.cancelCurrentMining();
     }
 
-    // --- Métodos Remotos RMI ---
 
     @Override
     public String getAddress() throws RemoteException {
@@ -310,7 +309,6 @@ public class P2PNode extends UnicastRemoteObject implements RemoteNode {
         return new ArrayList<>(mempool.values());
     }
 
-    // --- Auxiliares internos ---
 
     private boolean acceptTransactionLocally(Transaction tx) {
         if (tx == null || tx.getTxId() == null) return false;

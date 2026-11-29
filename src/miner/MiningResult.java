@@ -1,6 +1,6 @@
-package pt.ipt.technochained.miner;
+package miner;
 
-import pt.ipt.technochained.blockchain.Block;
+import blockchain.Block;
 
 public record MiningResult(
         Block minedBlock,

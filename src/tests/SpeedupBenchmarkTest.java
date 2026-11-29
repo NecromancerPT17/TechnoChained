@@ -1,9 +1,9 @@
-package pt.ipt.technochained.tests;
+package tests;
 
-import pt.ipt.technochained.blockchain.Block;
-import pt.ipt.technochained.blockchain.Blockchain;
-import pt.ipt.technochained.miner.MiningResult;
-import pt.ipt.technochained.miner.ParallelMiner;
+import blockchain.Block;
+import blockchain.Blockchain;
+import miner.MiningResult;
+import miner.ParallelMiner;
 
 import java.util.List;
 import java.util.Optional;

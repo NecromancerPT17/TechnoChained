@@ -1,4 +1,4 @@
-package pt.ipt.technochained.crypto;
+package crypto;
 
 import java.nio.ByteBuffer;
 import java.nio.charset.StandardCharsets;

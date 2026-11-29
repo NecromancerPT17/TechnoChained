@@ -1,4 +1,4 @@
-package pt.ipt.technochained.network;
+package network;
 
 import java.rmi.Naming;
 import java.rmi.Remote;
@@ -25,7 +25,6 @@ public final class RmiUtils {
         try {
             LocateRegistry.createRegistry(port);
         } catch (ExportException ignored) {
-            // O registry neste porto já estava criado nesta JVM
         }
         String address = getRemoteName(host, port, objectName);
         Naming.rebind(address, remote);

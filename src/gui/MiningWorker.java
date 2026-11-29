@@ -1,7 +1,7 @@
-package pt.ipt.technochained.gui;
+package gui;
 
-import pt.ipt.technochained.miner.MiningResult;
-import pt.ipt.technochained.network.P2PNode;
+import miner.MiningResult;
+import network.P2PNode;
 
 import javax.swing.*;
 import java.util.List;

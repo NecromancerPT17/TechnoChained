@@ -1,6 +1,6 @@
-package pt.ipt.technochained.blockchain;
+package blockchain;
 
-import pt.ipt.technochained.model.CredentialStatus;
+import model.CredentialStatus;
 
 import java.io.Serial;
 import java.io.Serializable;

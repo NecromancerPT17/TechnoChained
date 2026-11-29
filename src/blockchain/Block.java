@@ -1,7 +1,7 @@
-package pt.ipt.technochained.blockchain;
+package blockchain;
 
-import pt.ipt.technochained.crypto.CryptoUtils;
-import pt.ipt.technochained.model.Transaction;
+import crypto.CryptoUtils;
+import model.Transaction;
 
 import java.io.Serial;
 import java.io.Serializable;

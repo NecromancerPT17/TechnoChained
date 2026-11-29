@@ -1,6 +1,6 @@
-package pt.ipt.technochained.gui;
+package gui;
 
-import pt.ipt.technochained.network.P2PNode;
+import network.P2PNode;
 
 import javax.swing.*;
 

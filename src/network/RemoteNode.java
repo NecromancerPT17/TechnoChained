@@ -1,7 +1,7 @@
-package pt.ipt.technochained.network;
+package network;
 
-import pt.ipt.technochained.blockchain.Block;
-import pt.ipt.technochained.model.Transaction;
+import blockchain.Block;
+import model.Transaction;
 
 import java.rmi.Remote;
 import java.rmi.RemoteException;

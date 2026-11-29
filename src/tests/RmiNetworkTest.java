@@ -1,13 +1,13 @@
-package pt.ipt.technochained.tests;
+package tests;
 
-import pt.ipt.technochained.blockchain.Block;
-import pt.ipt.technochained.blockchain.CredentialRecord;
-import pt.ipt.technochained.model.Credential;
-import pt.ipt.technochained.model.CredentialStatus;
-import pt.ipt.technochained.model.Transaction;
-import pt.ipt.technochained.network.NodeListener;
-import pt.ipt.technochained.network.P2PNode;
-import pt.ipt.technochained.wallet.Wallet;
+import blockchain.Block;
+import blockchain.CredentialRecord;
+import model.Credential;
+import model.CredentialStatus;
+import model.Transaction;
+import network.NodeListener;
+import network.P2PNode;
+import wallet.Wallet;
 
 import java.nio.file.Path;
 import java.util.List;
@@ -57,7 +57,6 @@ public class RmiNetworkTest {
             Path certPath = tempDir.resolve("cert_rafael.json");
             Transaction txEmit = academia.issueCredential(cred, certPath);
 
-            // Validar leitura do JSON puro gerado sem dependências externas
             Credential reloaded = Credential.loadFromFile(certPath);
             System.out.println("JSON recarregado com assinatura válida? " + reloaded.verifySignature());
 

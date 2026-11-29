@@ -1,9 +1,9 @@
-package pt.ipt.technochained.wallet;
+package wallet;
 
-import pt.ipt.technochained.crypto.CryptoUtils;
-import pt.ipt.technochained.model.Credential;
-import pt.ipt.technochained.model.CredentialStatus;
-import pt.ipt.technochained.model.Transaction;
+import crypto.CryptoUtils;
+import model.Credential;
+import model.CredentialStatus;
+import model.Transaction;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

@@ -1,4 +1,4 @@
-package pt.ipt.technochained.model;
+package model;
 
 public enum CredentialStatus {
     ATIVO,

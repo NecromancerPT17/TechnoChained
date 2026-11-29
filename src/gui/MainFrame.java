@@ -1,14 +1,14 @@
-package pt.ipt.technochained.gui;
+package gui;
 
-import pt.ipt.technochained.blockchain.Block;
-import pt.ipt.technochained.blockchain.CredentialRecord;
-import pt.ipt.technochained.miner.MiningResult;
-import pt.ipt.technochained.model.Credential;
-import pt.ipt.technochained.model.CredentialStatus;
-import pt.ipt.technochained.model.Transaction;
-import pt.ipt.technochained.network.NodeListener;
-import pt.ipt.technochained.network.P2PNode;
-import pt.ipt.technochained.wallet.Wallet;
+import blockchain.Block;
+import blockchain.CredentialRecord;
+import miner.MiningResult;
+import model.Credential;
+import model.CredentialStatus;
+import model.Transaction;
+import network.NodeListener;
+import network.P2PNode;
+import wallet.Wallet;
 
 import javax.swing.*;
 import javax.swing.border.EmptyBorder;
@@ -41,7 +41,6 @@ public class MainFrame extends JFrame implements NodeListener {
 
     private MiningWorker activeMiningWorker;
 
-    // Separador 1 (Nó P2P & Blockchain)
     private JTextField txtPeerAddress;
     private JButton btnConnectPeer;
     private DefaultListModel<String> peersListModel;
@@ -54,18 +53,15 @@ public class MainFrame extends JFrame implements NodeListener {
     private JLabel lblMiningStatus;
     private JTextArea txtLogs;
 
-    // Separador 2 (Emissor)
     private JLabel lblIssuerStatus;
     private JTextField txtHolderName, txtHolderContact, txtHolderBio;
     private JTextField txtCourseName, txtModules, txtGrade, txtProjectRef, txtTargetHolderDid;
     private JTextField txtRevokeHolderDid, txtRevokeHash;
     private JComboBox<CredentialStatus> cmbNewStatus;
 
-    // Separador 3 (Titular)
     private JLabel lblHolderStatus;
     private JTextArea txtHolderCredentialView;
 
-    // Separador 4 (Verificador)
     private JLabel lblVerifyBanner;
     private JTextArea txtVerifyDetails;
 
@@ -109,7 +105,6 @@ public class MainFrame extends JFrame implements NodeListener {
         add(tabs, BorderLayout.CENTER);
     }
 
-    // --- SEPARADOR 1: NÓ P2P, MEMPOOL, MINERAÇÃO E BLOCKCHAIN ---
 
     private JPanel buildNodeTab() {
         JPanel panel = new JPanel(new BorderLayout(8, 8));
@@ -310,7 +305,6 @@ public class MainFrame extends JFrame implements NodeListener {
                 valid ? JOptionPane.INFORMATION_MESSAGE : JOptionPane.ERROR_MESSAGE);
     }
 
-    // --- SEPARADOR 2: EMISSOR (ACADEMIA) ---
 
     private JPanel buildIssuerTab() {
         JPanel panel = new JPanel(new BorderLayout(10, 10));
@@ -464,7 +458,6 @@ public class MainFrame extends JFrame implements NodeListener {
         }
     }
 
-    // --- SEPARADOR 3: TITULAR (CARTEIRA LOCAL) ---
 
     private JPanel buildHolderTab() {
         JPanel panel = new JPanel(new BorderLayout(10, 10));
@@ -537,7 +530,6 @@ public class MainFrame extends JFrame implements NodeListener {
         }
     }
 
-    // --- SEPARADOR 4: VERIFICADOR (RECRUTADOR) ---
 
     private JPanel buildVerifierTab() {
         JPanel panel = new JPanel(new BorderLayout(10, 10));
@@ -640,7 +632,6 @@ public class MainFrame extends JFrame implements NodeListener {
         lblVerifyBanner.setForeground(Color.WHITE);
     }
 
-    // --- Auxiliares ---
 
     private void promptWalletAction(boolean isIssuer, boolean createNew) {
         JTextField txtName = new JTextField(isIssuer ? "academia_ipt" : "aluno_rafael");
@@ -688,7 +679,6 @@ public class MainFrame extends JFrame implements NodeListener {
                 ? chooser.getSelectedFile() : null;
     }
 
-    // --- Callbacks do NodeListener (sempre na EDT) ---
 
     @Override
     public void onLog(String message) {
